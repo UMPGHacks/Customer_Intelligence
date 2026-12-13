@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & Streamlit secrets
+.env
+.env/*
+!.env/.example
+.streamlit/secrets.toml
+dashboard/.streamlit/secrets.toml
+
+# Large raw & intermediate datasets (exceeds GitHub 100 MB limit)
+data/primary/
+data/processed/amazon_model.csv
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & temporary files
+*.log
+*.tmp
+*.temp

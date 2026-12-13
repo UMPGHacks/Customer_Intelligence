@@ -1,0 +1,6 @@
+cluster,segment,customers,customer_pct,priority,objective,action,channel
+0,Champions,2333,46.42,High,Protect and expand high-value relationships,"VIP rewards, early access, loyalty benefits, premium cross-sell",Loyalty program + personalized email/app
+1,Loyal / Growth Customers,1862,37.05,High,Increase purchase frequency and customer value,"Bundles, personalized recommendations, loyalty milestones",Email/app personalization
+2,Emerging / Low-Engagement,542,10.78,Medium,Move customers toward repeat purchasing,"Category discovery, starter bundles, targeted incentives",Email/app/promotion
+3,Dormant / Low-Value,7,0.14,Low,Test inexpensive reactivation,Low-cost win-back campaign; suppress if response is poor,Low-cost automated campaign
+4,At-Risk / Low-Activity,282,5.61,High,Recover customers before further inactivity,"Time-sensitive reactivation, personalized offer, reminder",Email/app retargeting

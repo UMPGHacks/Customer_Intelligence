@@ -1,0 +1,72 @@
+# Customer Intelligence — Native Dark Theme
+# Configured via Streamlit theme tokens (no custom CSS required)
+
+[theme]
+base = "dark"
+primaryColor = "#B45309"              # Warm amber-gold (WCAG AA contrast with white button text)
+backgroundColor = "#0B0D10"           # Deep charcoal canvas
+secondaryBackgroundColor = "#14181F"  # Elevated card & widget surface
+codeBackgroundColor = "#14181F"
+textColor = "#F3F4F6"                 # Crisp off-white text
+linkColor = "#F59E0B"
+borderColor = "#272D37"               # Subtle slate border
+codeTextColor = "#E5E7EB"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+
+# Typography
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 14
+baseFontWeight = 400
+codeFontSize = "13px"
+headingFontSizes = ["28px", "22px", "18px", "16px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 500, 500]
+linkUnderline = false
+
+# Semantic colors
+redColor = "#F87171"
+orangeColor = "#FB923C"
+yellowColor = "#FBBF24"
+greenColor = "#34D399"
+blueColor = "#60A5FA"
+violetColor = "#A78BFA"
+grayColor = "#9CA3AF"
+
+# Chart palettes
+chartCategoricalColors = [
+    "#F59E0B",
+    "#60A5FA",
+    "#34D399",
+    "#A78BFA",
+    "#F87171",
+    "#38BDF8",
+    "#9CA3AF",
+]
+chartSequentialColors = [
+    "#1E293B",
+    "#1E3A5F",
+    "#1D4ED8",
+    "#2563EB",
+    "#3B82F6",
+    "#60A5FA",
+    "#93C5FD",
+    "#FBBF24",
+    "#F59E0B",
+    "#D97706",
+]
+
+# Dataframe styling
+dataframeBorderColor = "#272D37"
+dataframeHeaderBackgroundColor = "#14181F"
+
+[theme.sidebar]
+backgroundColor = "#101318"
+secondaryBackgroundColor = "#171C24"
+codeBackgroundColor = "#171C24"
+textColor = "#F3F4F6"
+borderColor = "#272D37"
+primaryColor = "#F59E0B"

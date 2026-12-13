@@ -1,0 +1,9 @@
+Dashboard Page,Recommended Visual,Content
+Executive Overview,KPI cards,"Customers, K, historical spend, high-priority customers"
+Segment Distribution,Bar / donut,Customer count and percentage by final segment
+Segment Value,Bar chart,Estimated historical value share by segment
+Customer Behavior,Cluster/profile visuals,"Recency, purchase frequency, spend and product diversity"
+RFM Alignment,100% stacked bar,RFM composition inside each K-Means segment
+Marketing Priority,Matrix / table,"Priority, objective and recommended action"
+Customer Explorer,Table + slicers,"Customer ID, segment, RFM, recency, frequency and spend"
+Methodology,Text panel,"Feature engineering, scaling, PCA, K-Means and validation metrics"

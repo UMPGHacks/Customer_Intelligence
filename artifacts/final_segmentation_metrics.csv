@@ -1,0 +1,5 @@
+metric,value
+n_clusters,5.0
+silhouette_score,0.2701169067396436
+davies_bouldin_index,1.2667905598457063
+calinski_harabasz_score,1209.4477080611327

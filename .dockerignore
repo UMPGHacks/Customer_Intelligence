@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+.env/
+
+# Notebooks, docs, and non-runtime assets
+.ipynb_checkpoints/
+notebooks/
+*.ipynb
+docs/
+ppt/
+artifacts/
+data/primary/
+
+# Git
+.git/
+.gitignore
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & temporary files
+*.log
+*.tmp
+*.temp

@@ -1,0 +1,7 @@
+Area,Limitation,Future Work
+Unsupervised interpretation,Cluster labels are business interpretations rather than observed ground-truth classes.,Validate segments against future customer outcomes and campaign response.
+K-Means assumptions,"K-Means assumes centroid-based, roughly spherical structure in the transformed feature space.","Compare K-Means with GMM, hierarchical clustering or density-based approaches."
+Temporal behavior,The segmentation is primarily historical and does not itself forecast future churn.,Introduce time-windowed features and survival/churn modeling.
+Causal inference,The analysis identifies associations and behavioral groups; it does not prove campaign causality.,Run controlled A/B tests on segment-specific interventions.
+Extreme small segment,"The dormant segment is very small, so its profile should be monitored before broad operational decisions.",Track the segment longitudinally and test whether the small group persists.
+Data quality,"Missing values, duplicate records and repeated purchase signatures require careful preprocessing and validation.",Build automated data-quality monitoring and incremental processing.

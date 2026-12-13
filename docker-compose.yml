@@ -1,0 +1,31 @@
+services:
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: customer-ml-api
+    command: >
+      uvicorn api.main:app --host 0.0.0.0 --port 8000
+    ports:
+      - "8000:8000"
+    environment:
+      PYTHONUNBUFFERED: "1"
+      RETENTION_INTELLIGENCE_PATH: "data/processed/retention_intelligence.csv"
+    restart: unless-stopped
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: customer-ml-dashboard
+    command: >
+      streamlit run dashboard/app.py --server.address=0.0.0.0 --server.port=8501 --server.headless=true
+    ports:
+      - "8502:8501"
+    environment:
+      API_URL: "http://api:8000"
+      RETENTION_INTELLIGENCE_PATH: "data/processed/retention_intelligence.csv"
+    depends_on:
+      - api
+    restart: unless-stopped
